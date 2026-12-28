@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>영상 제작 프롬프트</title><link rel="stylesheet" href="./style.css"><script defer src="./prompt.js"></script></head><body><main id="prompt-dialog" aria-labelledby="prompt-title">
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>영상 제작 프롬프트</title><link rel="stylesheet" href="./style.css?v=2"><script defer src="./prompt.js"></script></head><body><main id="prompt-dialog" aria-labelledby="prompt-title">
     <header class="dialog-header prompt-header">
       <h1 id="prompt-title">영상 제작 프롬프트</h1>
       
@@ -14,7 +14,7 @@
           <label for="prompt-copy-text">복사할 프롬프트</label>
           <textarea id="prompt-copy-text" readonly rows="2"></textarea>
         </div>
-        <div id="prompt-topics-list"></div>
+        <div id="prompt-topics-list" role="region" aria-labelledby="topics-title" tabindex="0"></div>
       </section>
       <section class="prompt-guide" aria-labelledby="prompt-guide-title">
         <h3 id="prompt-guide-title">사용방법</h3>

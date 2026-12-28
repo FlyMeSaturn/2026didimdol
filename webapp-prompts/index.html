@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>웹앱 제작 프롬프트</title><link rel="stylesheet" href="./style.css"><script defer src="./prompt.js"></script></head><body><main id="prompt-dialog" aria-labelledby="prompt-title">
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>웹앱 제작 프롬프트</title><link rel="stylesheet" href="./style.css?v=2"><script defer src="./prompt.js"></script></head><body><main id="prompt-dialog" aria-labelledby="prompt-title">
   <div class="dialog-head prompt-header"><h1 id="prompt-title">웹앱 제작 프롬프트</h1></div>
   <div class="prompt-layout">
     <section class="prompt-topics" aria-labelledby="topics-title">
@@ -8,7 +8,7 @@
       <p class="prompt-subtitle">복사한 문장에 [ &nbsp; ]가 있다면 원하는 내용으로 채워 주세요.</p>
       <p id="prompt-copy-state" role="status" aria-live="polite"></p>
       <div id="prompt-fallback" hidden><label for="prompt-copy-text">복사할 프롬프트</label><textarea id="prompt-copy-text" readonly rows="3"></textarea></div>
-      <div id="prompt-topics-list"></div>
+      <div id="prompt-topics-list" role="region" aria-labelledby="topics-title" tabindex="0"></div>
     </section>
     <section class="prompt-guide" aria-labelledby="prompt-guide-title">
       <h3 id="prompt-guide-title">사용방법</h3>
