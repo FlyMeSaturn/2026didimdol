@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>웹앱 제작 프롬프트</title><link rel="stylesheet" href="/style.css"><script defer src="/prompt.js"></script></head><body><main id="prompt-dialog" aria-labelledby="prompt-title">
+  <div class="dialog-head prompt-header"><h1 id="prompt-title">웹앱 제작 프롬프트</h1></div>
+  <div class="prompt-layout">
+    <section class="prompt-topics" aria-labelledby="topics-title">
+      <h3 id="topics-title">웹앱 주제</h3>
+      <p class="prompt-subtitle">주제를 클릭하면 프롬프트가 복사됩니다.</p>
+      <p class="prompt-subtitle">복사한 문장에 [ &nbsp; ]가 있다면 원하는 내용으로 채워 주세요.</p>
+      <p id="prompt-copy-state" role="status" aria-live="polite"></p>
+      <div id="prompt-fallback" hidden><label for="prompt-copy-text">복사할 프롬프트</label><textarea id="prompt-copy-text" readonly rows="3"></textarea></div>
+      <div id="prompt-topics-list"></div>
+    </section>
+    <section class="prompt-guide" aria-labelledby="prompt-guide-title">
+      <h3 id="prompt-guide-title">사용방법</h3>
+      <ol>
+        <li>왼쪽 목록에서 만들고 싶은 웹앱의 주제를 선택하세요. 주제를 클릭하면 자동으로 복사됩니다.</li>
+        <li>전북 AI의 바이브 코딩 기능을 열고 <kbd>Ctrl + V</kbd>를 눌러 붙여넣으세요.</li>
+        <li>원하는 기능이나 디자인을 추가로 입력하고 웹앱을 만들어 보세요.</li>
+        <li>완성된 웹앱을 테스트하고 게시한 뒤, 링크를 웹앱 모음집의 해당 분반에 올려 주세요.</li>
+      </ol>
+      <aside class="prompt-tips"><h4>Tips!</h4><p>처음에는 핵심 기능부터 만들고, 필요한 기능을 하나씩 추가해 보세요. <strong>실제 학생이나 교직원의 개인정보 대신 가상의 예시 데이터</strong>를 사용하세요.</p></aside>
+    </section>
+  </div>
+</main></body></html>

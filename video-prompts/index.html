@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>영상 제작 프롬프트</title><link rel="stylesheet" href="/style.css"><script defer src="/prompt.js"></script></head><body><main id="prompt-dialog" aria-labelledby="prompt-title">
+    <header class="dialog-header prompt-header">
+      <h1 id="prompt-title">영상 제작 프롬프트</h1>
+      
+    </header>
+    <div class="prompt-layout">
+      <section class="prompt-topics" aria-labelledby="topics-title">
+        <h3 id="topics-title">영상 주제</h3>
+        <p class="prompt-subtitle">주제를 클릭하면 프롬프트가 복사됩니다.</p>
+        <p class="prompt-subtitle">복사한 문장에 [ &nbsp; ]가 있다면 원하는 내용으로 채워 주세요.</p>
+        <p id="prompt-copy-state" role="status" aria-live="polite"></p>
+        <div id="prompt-fallback" hidden>
+          <label for="prompt-copy-text">복사할 프롬프트</label>
+          <textarea id="prompt-copy-text" readonly rows="2"></textarea>
+        </div>
+        <div id="prompt-topics-list"></div>
+      </section>
+      <section class="prompt-guide" aria-labelledby="prompt-guide-title">
+        <h3 id="prompt-guide-title">사용방법</h3>
+        <ol>
+          <li>왼쪽 목록에서 제작하고 싶은 영상 주제를 선택하세요. 주제를 클릭하면 자동으로 복사됩니다.</li>
+          <li>전북 AI의 비디오 생성 프롬프트에 <kbd>Ctrl + V</kbd>를 눌러 붙여넣으세요.</li>
+          <li><span class="optimization-label">프롬프트 최적화</span> 버튼을 누르면 영상 제작에 맞춘 프롬프트가 자동으로 작성됩니다.</li>
+          <li>프롬프트와 파라미터를 내 입맛에 맞게 수정한 뒤 비디오 생성 버튼을 클릭합니다.</li>
+        </ol>
+        <aside class="prompt-tips">
+          <h4>Tips!</h4>
+          <p>일반적으로 비디오 생성은 시간과 크레딧이 많이 들어요. 오늘은 가벼운 <strong>Seedance 1.0</strong> 또는 <strong>Seedance 2.0</strong>을 사용해서 <strong>5초~10초</strong>의 짧은 영상을 생성하겠습니다.</p>
+        </aside>
+        <div class="seedance-previews">
+          <a class="preview-link" target="_blank" rel="noopener noreferrer" href="https://kr.object.gov-ncloudstorage.com/factchat-public/media/video/203/20261216_154802_3335ba00d70d97375348e0a77b50bc96.mp4"><span aria-hidden="true">▶</span> Seedance 1.0 영상 미리보기</a>
+          <a class="preview-link" target="_blank" rel="noopener noreferrer" href="https://kr.object.gov-ncloudstorage.com/factchat-public/media/video/203/20261216_155630_c0387333390e6d2092b7920cc346d3e5.mp4"><span aria-hidden="true">▶</span> Seedance 2.0 영상 미리보기</a>
+        </div>
+      </section>
+    </div>
+  </main></body></html>

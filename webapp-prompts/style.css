@@ -1,0 +1,40 @@
+:root{color-scheme:dark;--bg:#101827;--panel:#182334;--raised:#202e42;--text:#f0f5fb;--muted:#aabbd1;--line:#34465d;--mint:#64e5ba;--blue:#8ab9ff;--error:#ff9eab;font:1rem/1.55 Pretendard,"Noto Sans KR","Malgun Gothic",system-ui,sans-serif;color:var(--text);background:var(--bg)}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;min-height:100dvh}h1,h2,p{margin:0}button,input,textarea{font:inherit}button,a,input,textarea{touch-action:manipulation}button{cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--mint);outline-offset:3px}a{color:inherit}a.sub-button{text-decoration:none}
+
+#prompt-dialog { width: min(980px, calc(100% - 24px)); padding: 24px; }
+.prompt-header { padding-bottom: 14px; margin-bottom: 18px; border-bottom: 1px solid var(--line); }
+.prompt-header h2 { font-size: 1.5rem; }
+.prompt-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 26px; align-items: start; }
+.prompt-layout h3 { margin: 0 0 8px; font-size: 1.125rem; color: var(--text); }
+.prompt-subtitle { font-size: .9375rem; color: var(--muted); }
+.prompt-topics { min-width: 0; }
+#prompt-copy-state { color: var(--mint); font-size: .875rem; min-height: 2.2rem; padding: 5px 0; overflow-wrap: anywhere; }
+#prompt-topics-list { max-height: min(57dvh, 570px); overflow-y: auto; scrollbar-color: #40766d #111c2b; padding: 0 8px 5px 3px; }
+.prompt-group { margin-bottom: 16px; }
+.prompt-group:last-child { margin-bottom: 0; }
+.prompt-group h4 { margin: 0 0 7px; color: var(--mint); font-size: .875rem; }
+.prompt-topic { display: flex; gap: 10px; justify-content: space-between; align-items: center; width: 100%; min-height: 44px; padding: 9px 12px; text-align: left; font-size: .9375rem; color: var(--text); background: #111c2b; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 5px; }
+.prompt-topic:hover, .prompt-topic.copied { background: #21483f; border-color: var(--mint); }
+.prompt-copy-icon { flex: none; width: 15px; height: 15px; position: relative; color: var(--muted); }
+.prompt-copy-icon::before, .prompt-copy-icon::after { content: ""; position: absolute; width: 9px; height: 10px; border: 1.5px solid currentColor; border-radius: 2px; background: #111c2b; }
+.prompt-copy-icon::before { left: 0; top: 0; }
+.prompt-copy-icon::after { left: 4px; top: 4px; }
+.prompt-guide { border-left: 1px solid var(--line); padding-left: 24px; }
+.prompt-guide ol { margin: 12px 0 22px; padding-left: 23px; color: var(--text); font-size: 1rem; line-height: 1.7; }
+.prompt-guide li { padding-left: 3px; margin-bottom: 14px; word-break: keep-all; overflow-wrap: anywhere; }
+.prompt-guide li::marker { color: var(--mint); font-weight: 800; }
+.prompt-guide kbd, .optimization-label { display: inline; font: inherit; color: var(--mint); font-weight: 750; }
+.prompt-guide kbd { white-space: nowrap; }
+.prompt-tips { border: 1px solid #40766d; border-radius: 12px; padding: 16px; background: #182d36; color: var(--muted); line-height: 1.7; font-size: .9375rem; }
+.prompt-tips h4 { margin: 0 0 7px; color: var(--mint); font-size: 1.125rem; }
+.prompt-tips strong { color: var(--text); }
+#prompt-copy-text { width: 100%; background: #111c2b; border: 1px solid var(--line); border-radius: 8px; padding: 8px; color: var(--text); font: inherit; resize: vertical; }
+ body{ background:linear-gradient(180deg,#101827 0%,#101827dd 45%,#10182750 100%),url("/pixel-coders.webp") center bottom/100% auto no-repeat; background-attachment:fixed;padding:clamp(20px,5vw,54px) 14px 40px; }
+ #prompt-dialog{margin:0 auto;width:min(1100px,100%);padding:clamp(18px,3vw,34px);background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 70px #0008;}
+ .prompt-header h1{font-weight:850;font-size:clamp(1.65rem,3vw,2.4rem);letter-spacing:-.05em;line-height:1.3;}
+ #prompt-topics-list{max-height:none;overflow-y:visible;padding:0;}
+ .prompt-guide{position:sticky;top:24px;}
+ #prompt-copy-state{position:sticky;top:0;background:var(--panel);z-index:3;min-height:2.2rem;}
+ .prompt-topic:focus-visible{outline:3px solid var(--mint);outline-offset:2px;}
+ @media(max-width:700px){body{padding:12px 10px 28px;background-size:auto,auto;}#prompt-dialog{padding:16px;border-radius:14px;}.prompt-layout{grid-template-columns:minmax(0,1fr);gap:20px;}.prompt-guide{border-left:0;border-top:1px solid var(--line);padding:20px 0 0;position:static;}#prompt-topics-list{max-height:55dvh;overflow:auto;}}
+ 
