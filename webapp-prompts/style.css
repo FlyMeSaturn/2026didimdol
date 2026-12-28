@@ -27,7 +27,10 @@
 .prompt-guide kbd { white-space: nowrap; }
 .prompt-tips { border: 1px solid #40766d; border-radius: 12px; padding: 16px; background: #182d36; color: var(--muted); line-height: 1.7; font-size: .9375rem; }
 .prompt-tips h4 { margin: 0 0 7px; color: var(--mint); font-size: 1.125rem; }
-.prompt-tips strong { color: var(--text); }
+.prompt-tips ul { margin: 0; padding-left: 1.15rem; }
+.prompt-tips ul li { margin-bottom: 0; }
+.prompt-tips li + li { margin-top: 8px; }
+.prompt-tips strong { color: var(--text); font-weight: 750; }
 #prompt-copy-text { width: 100%; background: #111c2b; border: 1px solid var(--line); border-radius: 8px; padding: 8px; color: var(--text); font: inherit; resize: vertical; }
  body{ background:linear-gradient(180deg,#101827 0%,#101827dd 45%,#10182750 100%),url("./pixel-coders.webp") center bottom/100% auto no-repeat; background-attachment:fixed;padding:clamp(20px,5vw,54px) 14px 40px; }
  #prompt-dialog{margin:0 auto;width:min(1100px,100%);padding:clamp(18px,3vw,34px);background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 70px #0008;}
