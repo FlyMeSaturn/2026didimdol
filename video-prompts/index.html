@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>영상 제작 프롬프트</title><link rel="stylesheet" href="./style.css?v=2"><script defer src="./prompt.js"></script></head><body><main id="prompt-dialog" aria-labelledby="prompt-title">
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>영상 제작 프롬프트</title><link rel="stylesheet" href="./style.css?v=3"><script defer src="./prompt.js?v=3"></script></head><body><main id="prompt-dialog" aria-labelledby="prompt-title">
     <header class="dialog-header prompt-header">
       <h1 id="prompt-title">영상 제작 프롬프트</h1>
       
@@ -23,7 +23,14 @@
           <li>전북 AI의 비디오 생성 프롬프트에 <kbd>Ctrl + V</kbd>를 눌러 붙여넣으세요.</li>
           <li><span class="optimization-label">프롬프트 최적화</span> 버튼을 누르면 영상 제작에 맞춘 프롬프트가 자동으로 작성됩니다.</li>
           <li>프롬프트와 파라미터를 내 입맛에 맞게 수정한 뒤 비디오 생성 버튼을 클릭합니다.</li>
+          <li>완성된 영상의 링크를 패들렛에 올려 주세요.</li>
         </ol>
+        <button type="button" id="open-video-guide" aria-haspopup="dialog" aria-controls="video-link-guide">
+          <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            <path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.75 1.75M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.75-1.75"/>
+          </svg>
+          영상 링크 복사하는 법
+        </button>
         <aside class="prompt-tips">
           <h4>Tips!</h4>
           <p>일반적으로 비디오 생성은 시간과 크레딧이 많이 들어요. 오늘은 가벼운 <strong>Seedance 1.0</strong> 또는 <strong>Seedance 2.0</strong>을 사용해서 <strong>5초~10초</strong>의 짧은 영상을 생성하겠습니다.</p>
@@ -34,4 +41,17 @@
         </div>
       </section>
     </div>
-  </main></body></html>
+  </main>
+  <dialog id="video-link-guide" aria-labelledby="video-guide-title" aria-describedby="video-guide-instruction">
+    <header>
+      <h2 id="video-guide-title">영상 링크 복사하는 법</h2>
+      <form method="dialog">
+        <button type="submit" aria-label="닫기" autofocus>
+          <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg>
+        </button>
+      </form>
+    </header>
+    <p id="video-guide-instruction">완성된 영상 위에서 마우스 오른쪽 버튼을 누른 뒤 <strong>동영상 주소 복사</strong>를 선택하세요.</p>
+    <img src="./copy-video-link.webp" width="580" height="326" alt="영상에서 마우스 오른쪽 버튼을 눌렀을 때 나타나는 메뉴에서 ‘동영상 주소 복사’가 선택된 모습">
+  </dialog>
+</body></html>

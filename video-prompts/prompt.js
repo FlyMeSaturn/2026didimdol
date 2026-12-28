@@ -1,4 +1,13 @@
 const byId=id=>document.getElementById(id);
+const videoGuide = byId('video-link-guide');
+byId('open-video-guide').addEventListener('click', () => videoGuide.showModal());
+videoGuide.addEventListener('click', event => {
+  if (event.target !== videoGuide) return;
+  const { left, right, top, bottom } = videoGuide.getBoundingClientRect();
+  if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) {
+    videoGuide.close();
+  }
+});
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e;}
 const promptGroups = [
   ['재미와 상상', [
