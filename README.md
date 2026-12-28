@@ -8,8 +8,10 @@
 | 영상 | [영상 상영관](https://flymesaturn.github.io/2026didimdol/video-gallery/) | [영상 제작 프롬프트](https://flymesaturn.github.io/2026didimdol/video-prompts/) |
 | 웹앱 | [웹앱 모음집](https://flymesaturn.github.io/2026didimdol/webapp-gallery/) | [웹앱 제작 프롬프트](https://flymesaturn.github.io/2026didimdol/webapp-prompts/) |
 
-6개 화면은 GitHub Pages에서 정적으로 제공됩니다. 메인 화면의 프롬프트 버튼은 각 GitHub Pages 프롬프트에 연결됩니다. 반을 선택하면 기존 ChatGPT Site의 해당 분반 게시판으로 이동합니다. 게시글·업로드·이모지·삭제 등 데이터가 필요한 기능은 기존 서버에서 그대로 동작합니다. 원본 게시판에서 분반 선택으로 돌아갈 경우 기존 ChatGPT Site 메인 화면으로 이동합니다.
+메인 화면과 프롬프트는 GitHub Pages에서 제공합니다. 분반 버튼을 누르면 개인 Cloudflare 계정의 [분반 게시판](https://didimdol-boards.astellar.workers.dev/)으로 이동합니다. 세 사이트 모두 1반부터 15반까지 운영하며 분반에서 돌아가면 해당 실습의 메인 화면이 열립니다.
 
-프롬프트 전용 사이트는 서버나 데이터베이스가 필요하지 않습니다. GitHub Pages 자체는 정적 호스팅 서비스이므로 갤러리의 저장·업로드 백엔드는 이 저장소에 포함되어 있지 않습니다. 기존 데이터나 서버 비밀값은 포함되지 않습니다.
+## 게시판 운영
 
-로컬 실행: 저장소 루트에서 `python -m http.server 8000` 실행 후 `http://localhost:8000/` 접속. HTTPS 또는 localhost에서 프롬프트 복사를 권장합니다.
+[서버 소스와 운영 안내](cloudflare-boards/README.md)를 확인하세요. 게시글, 이미지, 반응은 Cloudflare에 저장됩니다. 관리자 비밀번호는 Cloudflare의 비밀값으로 관리합니다. GitHub에서 화면을 수정해도 게시판 데이터는 바뀌지 않습니다. 분반 주소나 도메인이 변경되면 세 갤러리의 링크도 함께 수정하세요.
+
+GitHub Pages를 로컬에서 확인하려면 저장소 루트에서 `python -m http.server 8000`을 실행하고 `http://localhost:8000/`을 여세요. 이때도 메인 화면의 분반 버튼은 운영 서버를 가리킵니다.

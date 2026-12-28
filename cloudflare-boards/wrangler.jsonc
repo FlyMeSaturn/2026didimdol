@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "didimdol-boards",
+  "main": "src/index.js",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "durable_objects": { "bindings": [{ "name": "BOARDS", "class_name": "Gallery" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Gallery"] }]
+}

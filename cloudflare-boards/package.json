@@ -1,0 +1,17 @@
+{
+  "name": "didimdol-boards",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "deploy": "wrangler deploy",
+    "test": "node --test tests/*.test.js"
+  },
+  "devDependencies": {"wrangler":"4.177.0"},
+  "cloudflare": {
+    "bindings": {
+      "GALLERY_ADMIN_PIN": {"description": "게시글 관리용 숫자 네 자리. 비밀값으로 설정하세요."}
+    }
+  }
+}
